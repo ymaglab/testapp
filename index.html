@@ -1,41 +1,177 @@
-
-<!DOCTYPE html>
+<!doctype html>
 <html lang="he" dir="rtl">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>ניהול המשימות שלי</title>
-    <link rel="stylesheet" href="style.css">
-    <script src="script.js" defer></script>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="לומדים טריגונומטריה דרך הסברים, ניסויים ומשחקים">
+  <title>זווית אחרת | לומדים טריגונומטריה</title>
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
+  <header class="topbar">
+    <a class="brand" href="#home" aria-label="זווית אחרת - דף הבית">
+      <span class="brand-mark">∠</span><span>זווית אחרת</span>
+    </a>
+    <nav class="main-nav" aria-label="ניווט ראשי">
+      <a href="#learn">לומדים</a>
+      <a href="#lab">מעבדה</a>
+      <a href="#practice">מתרגלים</a>
+    </nav>
+    <button class="menu-button" id="menuButton" aria-label="פתיחת תפריט">☰</button>
+  </header>
 
-    <main class="container">
-        <header>
-            <h1>ניהול המשימות שלי</h1>
-            <p>ארגן את היום שלך בצורה פשוטה</p>
-        </header>
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-copy">
+        <span class="eyebrow">מתמטיקה, אבל בדרך אחרת</span>
+        <h1>מגלים את הסוד<br><span>שמאחורי הזווית</span></h1>
+        <p>לומדים טריגונומטריה צעד אחר צעד, משחקים עם משולשים ורואים איך המתמטיקה עובדת באמת.</p>
+        <div class="hero-actions">
+          <a class="button primary" href="#learn">מתחילים ללמוד <span>←</span></a>
+          <a class="button secondary" href="#lab">קפיצה למעבדה</a>
+        </div>
+        <div class="hero-note"><span class="pulse"></span> לומדים בקצב שלך. מנסים, טועים ומגלים.</div>
+      </div>
+      <div class="hero-art" aria-label="איור של משולש ישר זווית">
+        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+        <svg viewBox="0 0 460 350" role="img" aria-label="משולש ישר זווית עם זווית אלפא">
+          <defs>
+            <linearGradient id="triFill" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0" stop-color="#8b7cff" stop-opacity=".28"/>
+              <stop offset="1" stop-color="#35c9b1" stop-opacity=".12"/>
+            </linearGradient>
+          </defs>
+          <path d="M85 285 L365 285 L365 75 Z" fill="url(#triFill)" stroke="#8b7cff" stroke-width="5" stroke-linejoin="round"/>
+          <path d="M342 285 L342 262 L365 262" fill="none" stroke="#35c9b1" stroke-width="3"/>
+          <path d="M135 285 A50 50 0 0 0 125 250" fill="none" stroke="#ffb84d" stroke-width="4"/>
+          <text x="142" y="260" fill="#ffcf7a" font-size="22" font-weight="700">α</text>
+          <text x="205" y="315" fill="#dce2f4" font-size="17">ניצב</text>
+          <text x="382" y="183" fill="#dce2f4" font-size="17">ניצב</text>
+          <text x="195" y="155" fill="#bdb4ff" font-size="18" transform="rotate(-37 195 155)">יתר</text>
+          <circle cx="85" cy="285" r="7" fill="#ffb84d"/><circle cx="365" cy="285" r="7" fill="#35c9b1"/>
+        </svg>
+        <div class="floating-tag tag-top">SIN · COS · TAN</div>
+        <div class="floating-tag tag-bottom">כל זווית מספרת סיפור</div>
+      </div>
+    </section>
 
-        <section class="task-input">
-            <input
-                type="text"
-                id="taskInput"
-                placeholder="מה צריך לעשות?"
-            >
-            <button id="addTaskBtn">הוסף משימה</button>
-        </section>
+    <section class="section intro-section" id="learn">
+      <div class="section-heading">
+        <span class="eyebrow">מסלול הלמידה</span>
+        <h2>מתקדמים צעד אחר צעד</h2>
+        <p>מתחילים מהבסיס, בונים ביטחון ורק אז עוברים לחישובים.</p>
+      </div>
+      <div class="lesson-grid">
+        <article class="lesson-card">
+          <div class="lesson-icon purple">△</div><span class="lesson-number">01 · הבסיס</span>
+          <h3>מכירים את המשולש</h3><p>מהו משולש ישר זווית? מי הם היתר והניצבים?</p>
+          <a href="#triangleLesson">לשיעור הראשון ←</a>
+        </article>
+        <article class="lesson-card">
+          <div class="lesson-icon mint">∠</div><span class="lesson-number">02 · הרעיון</span>
+          <h3>מה הקשר לזווית?</h3><p>מגלים איך שינוי בזווית משפיע על צלעות המשולש.</p>
+          <a href="#lab">למעבדה ←</a>
+        </article>
+        <article class="lesson-card">
+          <div class="lesson-icon orange">ƒ</div><span class="lesson-number">03 · היחסים</span>
+          <h3>Sin, Cos ו-Tan</h3><p>לומדים שלושה יחסים חשובים בלי לשנן באופן עיוור.</p>
+          <a href="#ratios">לומדים את היחסים ←</a>
+        </article>
+      </div>
+    </section>
 
-        <section class="task-summary">
-            <span>סה"כ משימות: <strong id="totalTasks">0</strong></span>
-            <span>הושלמו: <strong id="completedTasks">0</strong></span>
-        </section>
+    <section class="section lesson-feature" id="triangleLesson">
+      <div class="feature-text">
+        <span class="eyebrow">שיעור 01 · הבסיס</span>
+        <h2>קודם כול, מכירים את המשולש</h2>
+        <p>משולש ישר זווית הוא משולש שיש בו זווית אחת של 90°. הצלע שמול הזווית הישרה נקראת <strong>יתר</strong>, ושתי הצלעות שיוצרות את הזווית הישרה נקראות <strong>ניצבים</strong>.</p>
+        <div class="tip-box"><span>💡</span><div><strong>טיפ לזכור:</strong> היתר תמיד נמצא מול הזווית של 90°, והוא גם הצלע הארוכה ביותר במשולש ישר זווית.</div></div>
+        <a class="text-link" href="#lab">עכשיו בואו נשחק עם המשולש ←</a>
+      </div>
+      <div class="mini-diagram">
+        <svg viewBox="0 0 360 270" role="img" aria-label="משולש עם יתר ושני ניצבים">
+          <path d="M48 220 L300 220 L300 45 Z" fill="#8b7cff" fill-opacity=".13" stroke="#9b8cff" stroke-width="4" stroke-linejoin="round"/>
+          <path d="M280 220 L280 200 L300 200" fill="none" stroke="#35c9b1" stroke-width="3"/>
+          <text x="135" y="246" fill="#dce2f4" font-size="17">ניצב</text>
+          <text x="310" y="140" fill="#dce2f4" font-size="17">ניצב</text>
+          <text x="135" y="116" fill="#bdb4ff" font-size="18" transform="rotate(-35 135 116)">יתר</text>
+          <text x="66" y="205" fill="#ffbd59" font-size="17">90°</text>
+        </svg>
+      </div>
+    </section>
 
-        <ul id="taskList"></ul>
+    <section class="section lab-section" id="lab">
+      <div class="section-heading">
+        <span class="eyebrow">מעבדת הניסויים</span>
+        <h2>משנים זווית. רואים מה קורה.</h2>
+        <p>גררו את המחוון ושימו לב איך צורת המשולש משתנה.</p>
+      </div>
+      <div class="lab-panel">
+        <div class="lab-visual">
+          <svg id="labSvg" viewBox="0 0 520 350" role="img" aria-label="משולש ישר זווית המשתנה לפי הזווית">
+            <path id="labTriangle" d="" fill="#8b7cff" fill-opacity=".16" stroke="#a99cff" stroke-width="4" stroke-linejoin="round"/>
+            <path id="rightMark" d="" fill="none" stroke="#35c9b1" stroke-width="3"/>
+            <path id="angleArc" d="" fill="none" stroke="#ffbd59" stroke-width="4"/>
+            <text id="angleLabel" fill="#ffcf7a" font-size="20" font-weight="700"></text>
+            <text id="baseLabel" fill="#e4e8f5" font-size="15">צלע צמודה</text>
+            <text id="heightLabel" fill="#e4e8f5" font-size="15">צלע מול</text>
+            <text id="hypLabel" fill="#bdb4ff" font-size="16">יתר</text>
+          </svg>
+        </div>
+        <div class="lab-controls">
+          <div class="angle-readout"><span>הזווית שלך</span><strong><span id="angleValue">35</span>°</strong></div>
+          <input type="range" id="angleSlider" min="10" max="80" value="35" step="1" aria-label="שינוי הזווית"/>
+          <div class="range-labels"><span>10°</span><span>80°</span></div>
+          <div class="measurements">
+            <div><span>צלע מול</span><strong id="oppositeValue">5.7</strong></div>
+            <div><span>צלע צמודה</span><strong id="adjacentValue">8.2</strong></div>
+            <div><span>יתר</span><strong>10</strong></div>
+          </div>
+          <div class="discovery" id="discoveryText">ככל שהזווית גדלה, הצלע שמולה מתארכת.</div>
+          <p class="small-note">במעבדה הזו אורך היתר נשאר 10 יחידות, ורק הזווית משתנה.</p>
+        </div>
+      </div>
+    </section>
 
-        <button id="clearCompletedBtn" class="clear-btn">
-            מחק משימות שהושלמו
-        </button>
-    </main>
+    <section class="section ratios-section" id="ratios">
+      <div class="section-heading">
+        <span class="eyebrow">שלושת היחסים החשובים</span>
+        <h2>שלושה שמות. רעיון אחד פשוט.</h2>
+        <p>ביחס לזווית שבחרנו, כל פונקציה משווה בין שתי צלעות.</p>
+      </div>
+      <div class="ratio-grid">
+        <article class="ratio-card sin"><div class="ratio-title"><b>sin</b><span>סינוס</span></div><div class="formula">מול ÷ יתר</div><p>משווה בין הצלע שמול הזווית לבין היתר.</p></article>
+        <article class="ratio-card cos"><div class="ratio-title"><b>cos</b><span>קוסינוס</span></div><div class="formula">צמוד ÷ יתר</div><p>משווה בין הצלע הצמודה לזווית לבין היתר.</p></article>
+        <article class="ratio-card tan"><div class="ratio-title"><b>tan</b><span>טנגנס</span></div><div class="formula">מול ÷ צמוד</div><p>משווה בין שתי הניצבות.</p></article>
+      </div>
+      <div class="formula-reminder">זוכרים: <strong>סינוס = מול / יתר</strong> · <strong>קוסינוס = צמוד / יתר</strong> · <strong>טנגנס = מול / צמוד</strong></div>
+    </section>
 
+    <section class="section practice-section" id="practice">
+      <div class="section-heading">
+        <span class="eyebrow">בודקים שהבנו</span>
+        <h2>אתגר קצר</h2><p>שאלה אחת בכל פעם. אפשר לנסות שוב וללמוד מההסבר.</p>
+      </div>
+      <div class="quiz-card">
+        <div class="quiz-top"><span>שאלה 1 מתוך 3</span><span class="quiz-progress"><i id="quizProgress"></i></span></div>
+        <h3 id="questionText">איזו צלע נמצאת מול הזווית הישרה?</h3>
+        <div class="answers" id="answers">
+          <button class="answer" data-answer="ניצב">ניצב</button>
+          <button class="answer" data-answer="יתר">יתר</button>
+          <button class="answer" data-answer="זווית חדה">זווית חדה</button>
+        </div>
+        <div class="feedback" id="feedback" aria-live="polite"></div>
+        <button class="button primary quiz-next" id="nextQuestion" disabled>לשאלה הבאה ←</button>
+      </div>
+    </section>
+
+    <section class="final-cta">
+      <div><span class="eyebrow">הסקרנות היא ההתחלה</span><h2>לא חייבים להבין בפעם הראשונה.<br>צריך רק לנסות.</h2></div>
+      <a class="button light" href="#home">חוזרים להתחלה ↑</a>
+    </section>
+  </main>
+
+  <footer><a class="brand" href="#home"><span class="brand-mark">∠</span><span>זווית אחרת</span></a><span>לומדים מתמטיקה דרך גילוי והתנסות</span><span>© 2026</span></footer>
+  <script src="script.js"></script>
 </body>
 </html>
