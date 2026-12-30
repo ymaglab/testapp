@@ -1,0 +1,41 @@
+
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ניהול המשימות שלי</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+    <main class="container">
+        <header>
+            <h1>ניהול המשימות שלי</h1>
+            <p>ארגן את היום שלך בצורה פשוטה</p>
+        </header>
+
+        <section class="task-input">
+            <input
+                type="text"
+                id="taskInput"
+                placeholder="מה צריך לעשות?"
+            >
+            <button id="addTaskBtn">הוסף משימה</button>
+        </section>
+
+        <section class="task-summary">
+            <span>סה"כ משימות: <strong id="totalTasks">0</strong></span>
+            <span>הושלמו: <strong id="completedTasks">0</strong></span>
+        </section>
+
+        <ul id="taskList"></ul>
+
+        <button id="clearCompletedBtn" class="clear-btn">
+            מחק משימות שהושלמו
+        </button>
+    </main>
+
+</body>
+</html>
